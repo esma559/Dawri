@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawri | لوحة الموظف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2>Dawri</h2>
+        <div>
+            <select id="language-select" aria-label="Choose language">
+                <option value="ar">العربية</option>
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+            </select>
+            <a href="index.html" data-i18n="home">الرئيسية</a>
+        </div>
+    </header>
+
+    <main class="staff-container">
+        <h1 data-i18n="staff_title">لوحة إدارة الطابور</h1>
+        <p data-i18n="staff_description">إدارة التذاكر واستدعاء الزوار.</p>
+
+        <section id="login-panel" class="panel">
+            <h2 data-i18n="login_title">تسجيل دخول الموظف</h2>
+            <form id="login-form">
+                <input id="email" type="email"
+                    placeholder="البريد الإلكتروني" required>
+                <input id="password" type="password"
+                    placeholder="كلمة المرور" required>
+                <button type="submit" data-i18n="login">تسجيل الدخول</button>
+            </form>
+            <p id="login-message"></p>
+        </section>
+
+        <section id="dashboard" class="panel" hidden>
+            <div class="staff-heading">
+                <h2 data-i18n="services">الخدمات</h2>
+                <button id="logout" class="secondary-button"
+                    data-i18n="logout">تسجيل الخروج</button>
+            </div>
+
+            <p id="message"></p>
+            <div id="services" class="services-grid"></div>
+
+            <h2 data-i18n="tickets">التذاكر</h2>
+            <button id="refresh" class="secondary-button"
+                data-i18n="refresh">تحديث القائمة</button>
+            <div id="tickets"></div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="staff.js"></script>
+</body>
+</html>

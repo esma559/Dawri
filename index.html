@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawri | نظام تنظيم الطوابير</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Dawri<span>.</span></div>
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#services">الخدمات</a>
+        <a href="#about">عن المشروع</a>
+    </nav>
+    <a href="#services" class="nav-btn">احصل على تذكرتك</a>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">تنظيم أذكى، انتظار أقل</span>
+            <h1>دورك أصبح<br><span>أسهل مع Dawri</span></h1>
+            <p>
+                احجز دورك إلكترونياً، تابع ترتيبك في الطابور
+                واستمتع بتجربة انتظار أكثر سهولة.
+            </p>
+            <a href="#services" class="main-btn">احجز دورك الآن ←</a>
+        </div>
+
+        <div class="ticket-card">
+            <div class="ticket-icon">🎟️</div>
+            <p>نظام التذاكر الإلكتروني</p>
+            <h2>انتظر دورك بذكاء</h2>
+            <div class="ticket-number">D-025</div>
+            <small>مثال على تذكرة إلكترونية</small>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>اختر الخدمة التي تريدها</h2>
+        <p>ابدأ رحلتك دون الوقوف في طوابير طويلة</p>
+
+        <div class="service-grid">
+            <div class="service">
+                <span>🏢</span>
+                <h3>الإدارة</h3>
+                <button onclick="getTicket(1)">احجز الآن</button>
+            </div>
+
+            <div class="service">
+                <span>ℹ️</span>
+                <h3>الاستعلامات</h3>
+                <button onclick="getTicket(2)">احجز الآن</button>
+            </div>
+
+            <div class="service">
+                <span>🤝</span>
+                <h3>خدمة العملاء</h3>
+                <button onclick="getTicket(3)">احجز الآن</button>
+            </div>
+        </div>
+
+        <div id="ticket-result"></div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>لماذا Dawri؟</h2>
+        <p>نحو تجربة انتظار منظمة، رقمية وأكثر كفاءة.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Dawri - جميع الحقوق محفوظة</p>
+</footer>
+
+<script 
+src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
